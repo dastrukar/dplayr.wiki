@@ -20,8 +20,19 @@ It should be noted that you can't declare 2 or more variables with the same name
 There are 2 special variables:
 `$srcprt` and `$preset`
 
+### `$srcprt`
 The `$srcprt` variable is used to tell dPlayR where your preferred source port is located.
 
 It has to be declared, or else dPlayR will throw an error.
 
 Example: `$srcprt=/path/to/doom/source/port`
+
+### `$preset`
+The $preset variable is used for stating what presets you want to use.
+
+It doesn't have to be declared, you can leave it blank if you'd like: `$preset=`
+
+Unlike normal variables, it can take multiple values.
+Each value is seperated by a comma`,`.
+
+Example: `$preset=preset1,preset2,preset3`

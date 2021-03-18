@@ -31,9 +31,8 @@ start; presetname #<- This preset won't have a name, an error will occur
 end;
 ```
 Note how the third preset example is named `preset`, not `preset name`.
-This is because, preset names can't have any whitespace.
 
-However, you may do this: `start;preset_name`
+Instead, you should do this: `start;preset_name`
 
 ## Using variables
 You can also use variables in presets.

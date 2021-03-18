@@ -4,7 +4,7 @@ Variables are declared like so:
 $name=value #<- This is valid
 $no = value #<- This is not valid
 ```
-Note how spaces aren't allowed.
+Notice how spaces aren't allowed.
 
 Variables declared in a preset will always be declared regardless of whether the preset is being used.
 Basically, there's no point in declaring a variable inside of a preset.

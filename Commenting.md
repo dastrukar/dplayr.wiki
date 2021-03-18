@@ -6,6 +6,6 @@ After that, any content after the `#` will be ignored/commented, until the end o
 Example:
 ```cfg
 # This is a comment!
-###### Any amount of hashtags is fine.
+###### Any amount of hashtags is fine. ### Can't break out of a comment. #######
 not_a_comment # Anything after a hashtag is a comment, until the end of the line.
 ```

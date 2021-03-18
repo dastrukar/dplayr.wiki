@@ -7,5 +7,5 @@ Example:
 ```cfg
 # This is a comment!
 ###### Any amount of hashtags is fine. ### Can't break out of a comment. #######
-not_a_comment # Anything after a hashtag, is a comment until the end of the line.
+not_a_comment # Anything after a `#`, is a comment until the end of the line.
 ```

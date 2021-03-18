@@ -6,6 +6,9 @@ $no = value #<- This is not valid
 ```
 Note how spaces aren't allowed.
 
+Variables declared in a preset will always be declared regardless of whether the preset is being used.
+Basically, there's no point in declaring a variable inside of a preset.
+
 Variables can then be called:
 ```cfg
 [$name] #<- Will return a value, if no value was declared, panic.

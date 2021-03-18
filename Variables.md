@@ -1,3 +1,4 @@
+## Basics Variable Usage
 Variables are declared like so: 
 ```cfg
 $name=value #<- This is valid
@@ -15,4 +16,12 @@ Variables can then be called:
 It should be noted that you can't declare 2 or more variables with the same name.
 
 
+## Special Variables
+There are 2 special variables:
+`$srcprt` and `$preset`
 
+The `$srcprt` variable is used to tell dPlayR where your preferred source port is located.
+
+It has to be declared, or else dPlayR will throw an error.
+
+Example: `$srcprt=/path/to/doom/source/port`

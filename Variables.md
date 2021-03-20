@@ -39,7 +39,7 @@ It has to be declared, or else dPlayR will throw an error.
 Example: `$srcprt=/path/to/doom/source/port`
 
 ### `$preset`
-The $preset variable is used for stating what presets you want to use.
+The `$preset` variable is used for stating what presets you want to use.
 
 It doesn't have to be declared, you can leave it blank if you'd like: `$preset=`
 

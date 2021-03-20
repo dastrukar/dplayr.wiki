@@ -15,3 +15,6 @@ The value above will now be interpreted as:
 
 
 `C:/Users/Example User/thing`
+
+
+Quoting is not supported for variables and presets. (yet)

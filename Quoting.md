@@ -1,6 +1,6 @@
 By default, all arguments are split by any whitespace char.
 ```cfg
--file C:/Users/Example User/thing
+-file C:/Users/Example User/thing  # Note the space
 ```
 The value `C:/Users/Example User/thing` will be processed as:
 
